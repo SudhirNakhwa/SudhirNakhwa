@@ -1,6 +1,8 @@
 # Hello 
 
-I am Sudhir Nakhwa a Product Manager.
+I am Sudhir Nakhwa
+
+Product Leader | Entrepreneur | Startup Advisor
 
 ## About me
 
@@ -9,18 +11,16 @@ I am Sudhir Nakhwa a Product Manager.
 
 ## My goal
 
-I want to use GitHub to [your goal].
-
+- 🔭 I’m currently working on advising FoodieKit, a startup that is transforming the food industry for private chefs and restaurants
  
 ## Connect with me
 
-https://www.linkedin.com/in/sudhirnakhwa
+ 📫 How to reach me: https://www.linkedin.com/in/sudhirnakhwa
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
+
+- 🌱 I’m currently learning as much as I can about AI and AGI
+- 👯 I’m looking to collaborate on impacting humanity in meaningful ways
+<!-- - 🤔 I’m looking for help with ...
 - 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
+->
 - ⚡ Fun fact: Trained Pastry Chef, Frech Wine Scholar, Global Nomad, passionate about impacting domestic abuse and saving dogs!
