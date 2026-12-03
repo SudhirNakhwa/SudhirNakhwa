@@ -1,3 +1,22 @@
+# Hello 
+
+I am Sudhir Nakhwa a Product Manager.
+
+## About me
+
+-  I'm based in Melissa, Texas, USA
+-  I work on Retail, FinTech, Logistics, and Telecom
+
+## My goal
+
+I want to use GitHub to [your goal].
+
+ 
+## Connect with me
+
+https://www.linkedin.com/in/sudhirnakhwa
+
+
 ## Hi there 👋
 
 <!--
